@@ -1,0 +1,63 @@
+Names: Seth Eno
+Lab: Week 8 (Giving the Model Eyes)
+Date: 11/19/2026
+Sample images used (if any):
+
+Answer without using GenAI. There's no right or wrong answer; base your
+answers on what you actually saw in this lab.
+
+1. Confidence (Task 2): What was your unusual object, what did the model call
+   it, and did its tone ever match its accuracy?
+
+My unusual object was a block of stropping compound. The model called it a solid, rectangular prism or block of matte green material. Its tone only matched its accuracuracy when we asked it to rate its confidence and prefaced "If you're not sure, say so."
+
+2. Counting (Task 3): Where was your counting cliff? Give the true and
+   reported counts for each pile, with and without counting one by one. Did a
+   second run give the same counts?
+
+My counting cliff was between 3 and 12. It was close with 12, so I'm guessing it would succeed with 10 coins.
+
+── my_pile3 (really has 3 coins)
+   Quick count:   2
+   Careful count, the end of its answer: ...1. Coin
+2. Coin
+3. Coin
+
+**Total: 3**
+
+── my_pile12 (really has 12 coins)
+   Quick count:   13
+   Careful count, the end of its answer: ...Lower left, partially visible)
+13. (Lower right, partially visible)
+14. (Under the top center coin)
+
+**Total Count: 14**
+
+── my_pile25 (really has 25 coins)
+   Quick count:   13
+   Careful count, the end of its answer: ... 10
+11. Coin 11
+12. Coin 12
+13. Coin 13
+14. Coin 14
+15. Coin 15
+16. Coin 16
+17. Coin 17
+18. Coin 18
+
+**Total: 18 coins**
+
+When I ran it again it failed the first, was further off on 12, but closer on 25.
+
+3. Screenshots (Task 4): Compare the two diagnoses. What does this tell you
+   about pasting screenshots into an AI assistant instead of copying the text?
+
+Both were able to identify the error as a key error, but the diagnosis for the small image was that they key was named wrong, and the diagnosis for the big one was that row[fn] is not an iterable object. This tells me an AI might miss some words in images which could change its diagnosis, so when possible you should paste text.
+
+
+4. Alt-text (Task 5): Write a better alt-text for one of your photos than the
+   model's, and explain what you changed and why.
+
+Image of a golden retriever with a tennis ball in its mouth on a golf course on a sunny day.
+I added that the dog was a golden retriever and that the dog was on a golf course not just on grass. I thought those additions made it easier to imagine the image because there is a lot of variation in dogs and grass and specifying gives a better description. The model really the trees in the background which I didn't because they weren't the focus of the image. 
+

@@ -1,6 +1,6 @@
-Names: (your name and your lab partner's name)
+Names: Seth Eno
 Lab: Week 7 (Giving the Model Hands)
-Date:
+Date: 11/15/2026
 
 Answer without using GenAI. There's no right or wrong answer; base your
 answers on what you actually saw in this lab.
@@ -18,13 +18,15 @@ I built a dice rolling tool. The model did use it correctly on all three request
    recover? If you were writing tools for a real assistant, what would you
    make sure every description and every error message says?
 
-
+It passed the right date format on all but the vague description. In that one, it needed the error message to recover. If I were writing tools for a real assistant I would make sure the description and error message contained the expected funtion input in case the user request needed reformatting.
 
 
 3. Self-checks (Task 4): What confidence scores did your impossible questions
    get? Would you trust this model's confidence score enough to automatically
    hide answers it rates 1 or 2? Why or why not?
 
+No score and 1/5.
+No, because the 2/5 answer it gave my tricky question was pretty good, and the 1/5 asked for more context which was a good response.
 
 
 4. Reflection: The chapter's recurring lesson is that "there's no best model,
@@ -32,5 +34,6 @@ I built a dice rolling tool. The model did use it correctly on all three request
    letting a model take real actions (sending email, spending money) on your
    behalf?
 
+I would test safety nets on edge cases to make sure nothing goes catastrophically wrong.
 
 

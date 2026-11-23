@@ -24,9 +24,9 @@ def show_confidence(question):
                               "human and a source check before the reader sees it")
 
 questions = [
-    "What will I eat for dinner next Tuesday?",          # ← impossible
-    "What is my best friend's middle name?",              # ← impossible
-    "In what year did the Battle of Hastings happen?",    # ← tricky but knowable
+    "What is your favorite color of star?",          # ← impossible
+    "Who is my dad?",              # ← impossible
+    "What caused the big bang? (the singularity)",    # ← tricky but knowable
 ]
 
 print("Sophia answers each question, then rates how sure she is from 1 to 5,")
