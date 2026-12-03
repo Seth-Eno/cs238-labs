@@ -1,0 +1,29 @@
+Names: (your name and your lab partner's name)
+Lab: Week 9 (Where Did the Time Go?)
+Date:
+
+Answer without using GenAI. There's no right or wrong answer; base your
+answers on what you actually saw in this lab.
+
+1. The two halves (Tasks 1 and 3): Using your numbers, which is usually the
+   bottleneck, reading or writing? When does reading start to matter?
+
+
+
+2. Models (Task 2): Which model would you pick for a snappy chat feature, and
+   which would you avoid? Justify it with your measurements.
+
+
+
+3. Conversations (Task 4): Explain in two or three sentences why a long chat
+   gets slower, what the KV cache saves, and what it can't save (hint: the
+   tokens being written haven't been cached yet).
+
+
+
+4. Batching (Task 5): Report your savings, or losses: tokens sent, tokens
+   written, and seconds. When would you batch in a real application, and
+   what could go wrong as the batch grows?
+
+
+
