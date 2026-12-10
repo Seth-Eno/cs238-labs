@@ -1,6 +1,6 @@
-Names: (your name and your lab partner's name)
+Names: Seth Eno
 Lab: Week 9 (Where Did the Time Go?)
-Date:
+Date: 12/3/2026
 
 Answer without using GenAI. There's no right or wrong answer; base your
 answers on what you actually saw in this lab.
@@ -8,22 +8,24 @@ answers on what you actually saw in this lab.
 1. The two halves (Tasks 1 and 3): Using your numbers, which is usually the
    bottleneck, reading or writing? When does reading start to matter?
 
-
+Writing is usually the bottleneck because it takes more time to generate a token than to read one. Reading scales roughly linearly with prompt length. Around 4000 tokens it takes a second to read which is a noticable difference.
 
 2. Models (Task 2): Which model would you pick for a snappy chat feature, and
    which would you avoid? Justify it with your measurements.
 
-
+I would choose llama3.2:1b because it generated tokens almost twice as fast as the other models. I would avoid qwen3:4b because it can only generate 64 tokens every second.
 
 3. Conversations (Task 4): Explain in two or three sentences why a long chat
    gets slower, what the KV cache saves, and what it can't save (hint: the
    tokens being written haven't been cached yet).
 
-
+A long chat gets slower because each new respone must read the whole previous conversation which takes about a second for every 4000 tokens. The KV cache saves the vector embeddings of the previous computation so you don't need to calculate the weights of all the previous tokens when you find the next most likely token. It can't save the embeddings of the tokens being written so it still has to calculate some of the weights.
 
 4. Batching (Task 5): Report your savings, or losses: tokens sent, tokens
    written, and seconds. When would you batch in a real application, and
    what could go wrong as the batch grows?
 
-
+One question per call: 469 tokens sent, 88 tokens written, 13.7 seconds
+All questions together: 132 tokens sent, 78 tokens written, 3.2 seconds
+I would batch in a real application when each question was independent and I had all the questions at once. If the batch grows too much the model might start forgetting questions at the beggining and end.
 

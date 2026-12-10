@@ -8,16 +8,15 @@ from genai import set_host, time_chat
 
 set_host("http://localhost:11434")   # this week runs on your own computer
 
-ctx = ("CS238 meets Tuesdays and Thursdays from 1:00 to 1:50 pm in KRH 327. "   # ← yours
-       "Quizzes are on Tuesday mornings on D2L and cover the previous week. "
-       "Labs are submitted on D2L, and project milestones are due Sunday "
-       "at 11:59 pm.")
+ctx = ("A student majoring in computer science must complete 60 quarter hours in the major, "
+        "the required cognates, the general studies program, and all baccalaureate degree requirements"
+        "outlined in this bulletin. Senior students are required to take the Major Field Test (MFT).")
 qs = [                                                                           # ← yours
-    "When does the class meet?",
-    "Where does it meet?",
-    "When are quizzes?",
-    "Where are labs submitted?",
-    "When are milestones due?",
+    "how many quarter hours must students complete?",
+    "what categories of classes must students complete?",
+    "What do seniors have to complete?",
+    "What major is this bulletin for?",
+    "What level of education is this bulletin for?",
 ]
 
 print(f"Your {len(qs)} questions about your paragraph, asked two ways.\n")

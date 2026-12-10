@@ -1,0 +1,32 @@
+Names: (your name and your lab partner's name)
+Lab: Week 10 (Thinking Models)
+Date:
+
+Answer without using GenAI. There's no right or wrong answer; base your
+answers on what you actually saw in this lab.
+
+1. The trace (Task 1): What was your trick problem? Quote (or paraphrase) the
+   moment in the trace where the model caught its first instinct, or say
+   where it went wrong.
+
+
+
+2. Depth, breadth, or code (Tasks 3 and 4): For each of the three tools (a
+   thinking model, a majority vote, a program), give one kind of problem it
+   rescues and one it can't.
+
+
+
+3. Write the policy you'd ship (the chapter's Exercise 5): Using your timings
+   from Task 2, write a two-sentence routing policy for a homework-helper app:
+   which questions get the slow thinking model, which get the fast one, and
+   what evidence from your own measurements backs each clause.
+
+
+
+4. Your own System 1 (Exercise 3): Describe a question that once fooled you,
+   where the instant answer felt right and was wrong. Which of this week's
+   tools is closest to the "slow second look" that would have caught it?
+
+
+
