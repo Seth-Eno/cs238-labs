@@ -1,6 +1,6 @@
-Names: (your name and your lab partner's name)
+Names: Seth Eno
 Lab: Week 10 (Thinking Models)
-Date:
+Date: 12/10/2026
 
 Answer without using GenAI. There's no right or wrong answer; base your
 answers on what you actually saw in this lab.
@@ -9,24 +9,29 @@ answers on what you actually saw in this lab.
    moment in the trace where the model caught its first instinct, or say
    where it went wrong.
 
-
+My question was "Riddle me this: if I had any number of elves in santa's workshop and I pulled out a random elf, noted whether its meeting quota or not, put it back, and pulled a random elf again, what proportion of elves would slide under my radar? I do this a number of times equal to the number of elves in the workshop."
+The moment it caught its instinct of 1/N was "wait, the problem is a bit ambiguous. Let's think of standard probability problems." And then it figured it out.
 
 2. Depth, breadth, or code (Tasks 3 and 4): For each of the three tools (a
    thinking model, a majority vote, a program), give one kind of problem it
    rescues and one it can't.
 
-
+Thinking: It rescues trick problems where an instinct is incorrect. It doesn't rescue classic problems like how many letters are in a word.
+Majority: It rescues an unlucky guess from a model on problems which it would normally get right. It doesn't rescue problems where it would normally be wrong because the wrong answer will get the majority.
+Program: It rescues word problems with simple calculations. It doesn't rescue word problems with vague or unclear wording.
 
 3. Write the policy you'd ship (the chapter's Exercise 5): Using your timings
    from Task 2, write a two-sentence routing policy for a homework-helper app:
    which questions get the slow thinking model, which get the fast one, and
    what evidence from your own measurements backs each clause.
 
-
+Send long prompts containing mathematics concepts, and send riddles or anything that looks like a trick question to the slow model qwen3:4b.
+Send commonly asked, short questions, and single-step mathematics questions to qwen2.5-coder.
+The thinking model only took 3.8s for an easy question, so the cost of giving easy problems to the hard model isn't terrible. So I am erring on the side of giving more problems to qwen3:4b. Which questions I send to which model came from which models did well on the prompts in tax.py. Qwen2.5-coder did not do well on the riddle.
 
 4. Your own System 1 (Exercise 3): Describe a question that once fooled you,
    where the instant answer felt right and was wrong. Which of this week's
    tools is closest to the "slow second look" that would have caught it?
 
-
+A question that fooled me on the first go was the how to put an elephant in a freezer riddle. Thinking would have caught it. A reasoning trace would have revealed that the elephant and giraffe were meant to distract you from the actual question of how to get across the river.
 

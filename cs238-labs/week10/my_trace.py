@@ -9,8 +9,7 @@ from genai import get_host
 
 client = ollama.Client(host=get_host())
 
-question = ("A notebook and a pen cost $2.30 together, and the notebook "   # ← yours
-            "costs $2.00 more than the pen. How much is the pen?")
+question = ("Riddle me this: if I had any number of elves in santa's workshop and I pulled out a random elf, noted whether its meeting quota or not, put it back, and pulled a random elf again, what proportion of elves would slide under my radar? I do this a number of times equal to the number of elves in the workshop.")
 print(f"Your question: {question}\n")
 print("Below is qwen3:4b's whole reasoning, then the last line of its")
 print("final answer. This can take a minute.\n")
